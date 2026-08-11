@@ -1,0 +1,6 @@
+venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+Задание
+api-Stelar_Burger_10.25.pdf

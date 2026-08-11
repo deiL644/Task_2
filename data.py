@@ -1,0 +1,15 @@
+BASE_URL = "https://qa-stellarburgers.education-services.ru"
+
+USER_ALREADY_EXISTS_MESSAGE = "User already exists"
+REQUIRED_FIELDS_MESSAGE = "Email, password and name are required fields"
+INCORRECT_LOGIN_MESSAGE = "email or password are incorrect"
+AUTH_REQUIRED_MESSAGE = "You should be authorised"
+INGREDIENTS_REQUIRED_MESSAGE = "Ingredient ids must be provided"
+INCORRECT_INGREDIENTS_MESSAGE = "One or more ids provided are incorrect"
+
+UPDATED_USER_EMAIL = "updated@example.com"
+UPDATED_USER_PASSWORD = "UpdatedPassword123"
+UPDATED_USER_NAME = "Updated Name"
+INVALID_USER_EMAIL = "wrong@example.com"
+INVALID_USER_PASSWORD = "wrong_password"
+INVALID_INGREDIENT_HASH = "invalid_hash"
